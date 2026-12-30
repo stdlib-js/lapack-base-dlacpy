@@ -6,12 +6,23 @@
 
 ## Unreleased (2026-12-30)
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f375f39`](https://github.com/stdlib-js/stdlib/commit/f375f3915df52f7fdf023c2a25d33d93deffbcf6) - return output matrix unchanged when M or N is nonpositive [(#18039)](https://github.com/stdlib-js/stdlib/pull/18039)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`f375f39`](https://github.com/stdlib-js/stdlib/commit/f375f3915df52f7fdf023c2a25d33d93deffbcf6) - **fix:** return output matrix unchanged when M or N is nonpositive [(#18039)](https://github.com/stdlib-js/stdlib/pull/18039) _(by Aryan Sharma)_
 -   [`31fd4ed`](https://github.com/stdlib-js/stdlib/commit/31fd4ed6978e4fe78b2d3383899b3da218113148) - **bench:** ensure all matrix elements are initialized [(#17822)](https://github.com/stdlib-js/stdlib/pull/17822) _(by Aryan Sharma)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`3208321`](https://github.com/stdlib-js/stdlib/commit/320832192c8d32b18d24c7342ba1cf03cc5affea) - **bench:** refactor to use dynamic memory allocation [(#14099)](https://github.com/stdlib-js/stdlib/pull/14099) _(by Philipp Burckhardt, Athan Reines)_
